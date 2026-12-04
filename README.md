@@ -14,7 +14,7 @@ Key dependencies for running MeDPR:
 * torchvision==0.19.1+cu118
 ## Citation
 If you find our work helpful, please consider citing our paper. It would mean a lot to us. ⭐⭐⭐
-```bibtex
+bibtex
 @article{MENG2026135873,
   title = {MeDPR: Memory-augmented deception prototypes learning with dynamic routing for fake news detection},
   journal = {Neurocomputing},
